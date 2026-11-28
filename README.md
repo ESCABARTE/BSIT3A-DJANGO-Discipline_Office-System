@@ -1,5 +1,18 @@
 # Discipline Office Management System
 
+## Previous Points
+
+- Built as a Django-based disciplinary office management system.
+- Supports student information, violations, disciplinary cases, apology letters, meetings, reports, and role-based access.
+- Uses Python/Django with HTML, CSS, JavaScript, SQLite, Django ORM, Pytest, and OpenPyXL.
+- Developed as a BSIT capstone project for educational institution disciplinary office processes.
+
+## Authors
+
+- **Agus, Ralph Romeo**
+- **Fernandez, Christopher**
+- **Escabarte, Mark Gil**
+
 A Django-based web application for managing student disciplinary records, violations, cases, meetings, apology letters, and user access in an educational institution.
 
 ## Features
@@ -140,12 +153,6 @@ The current settings are intended for development and include development-orient
 - Add database credentials and backups
 - Restrict media and static file access as needed
 - Avoid committing real student or sensitive records to the repository
-
-## Authors
-
-- **Agus, Ralph Romeo**
-- **Fernandez, Christopher**
-- **Escabarte, Mark Gil**
 
 ## Project Status
 
